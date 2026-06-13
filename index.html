@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Electronics Store</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="./main.css" />
+</head>
+
+<body>
+  <nav class="nav">
+    <span class="nav-logo">cyber</span>
+    <input class="nav-search" placeholder="🔍  Search products..." />
+    <div class="nav-links">
+      <span onclick="showPage('home')" style="color: #fff">Home</span>
+      <span onclick="showPage('home')">About</span>
+      <span onclick="showPage('products')">Catalog</span>
+      <span>Blog</span>
+    </div>
+    <div class="nav-icons">
+      <i class="ti ti-heart" onclick="showPage('home')"></i>
+      <i class="ti ti-shopping-cart" onclick="showPage('home')"></i>
+      <i class="ti ti-user"></i>
+    </div>
+  </nav>
+
+  <!-- ===== HOME PAGE ===== -->
+  <div id="page-home" class="page active">
+    <div class="hero">
+      <div class="hero-text">
+        <p style="
+              font-size: 11px;
+              color: #f0c040;
+              text-transform: uppercase;
+              letter-spacing: 2px;
+              margin-bottom: 8px;
+            ">
+          Pro Beyond
+        </p>
+        <h1>
+          iPhone 14 <span style="font-weight: 900; color: #fff">Pro</span>
+        </h1>
+        <p style="
+              color: #aaa;
+              font-size: 13px;
+              margin: 8px 0 20px;
+              max-width: 280px;
+            ">
+          Created to change everything for the better. Pro. And pro max.
+        </p>
+        <button class="btn-primary" onclick="showPage('products')">
+          Shop Now
+        </button>
+      </div>
+      <div class="hero-img">
+        <img src="./Iphone Image.png" alt="">
+      </div>
+    </div>
+
+    <div class="featured-grid">
+      <div class="feat-card" onclick="showPage('detail')">
+        <div class="feat-icon">
+          <img src="./PlayStation.png" alt="">
+        </div>
+        <h3>Playstation 5</h3>
+        <p>Next-gen gaming console</p>
+      </div>
+      <div class="feat-card" onclick="showPage('detail')">
+        <div class="feat-icon">
+          <img src="./Cover.png" alt="">
+        </div>
+        <h3>Macbook Air</h3>
+        <p>Supercharged by M2 chip</p>
+      </div>
+      <div class="feat-card" onclick="showPage('detail')">
+        <div class="feat-icon">
+          <img src="./Iphone 14 pro 1 (3).png" alt="">
+        </div>
+        <h3>Apple AirPods Max</h3>
+        <p>Premium listening experience</p>
+      </div>
+    </div>
+
+    <div class="section-title">Browse By Category</div>
+    <div class="cat-row">
+      <div class="cat-chip active">
+        <i class="ti ti-device-mobile"></i> iPhones
+      </div>
+      <div class="cat-chip"><i class="ti ti-watch"></i> Smart Watches</div>
+      <div class="cat-chip"><i class="ti ti-camera"></i> Cameras</div>
+      <div class="cat-chip"><i class="ti ti-headphones"></i> Headphones</div>
+      <div class="cat-chip">
+        <i class="ti ti-device-laptop"></i> Computers
+      </div>
+      <div class="cat-chip"><i class="ti ti-device-desktop"></i> Desktop</div>
+    </div>
+
+    <div class="section-title">New Arrival</div>
+    <div class="products-row">
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img class="rasm" src="./Iphone 14 pro 1 (4).png" alt="">
+        </div>
+        <div class="prod-name">Apple iPhone 14 Pro 256GB Gold (MQ0F3RX)</div>
+        <div class="prod-price">$900</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img class="rasm" src="./Iphone 14 pro 1 (1).png" alt="">
+        </div>
+        <div class="prod-name">Blackmagic Pocket Cinema Camera 6K Pro</div>
+        <div class="prod-price">$2535</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="wish" style="color: #e44"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img class="rasm" src="./Iphone 14 pro 1 (2).png" alt="">
+        </div>
+        <div class="prod-name">
+          Apple Watch Series 8 GPS 41mm Starlight Aluminum
+        </div>
+        <div class="prod-price">$389</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img src="./Iphone 14 pro 1 (3).png" alt="" class="rasm">
+        </div>
+        <div class="prod-name">AirPods Max Silver Starlight Aluminum</div>
+        <div class="prod-price">$549</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+    </div>
+
+    <div class="products-row">
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img class="rasm" src="./Iphone 14 pro 1 (5).png" alt="">
+        </div>
+        <div class="prod-name">Samsung Galaxy Watch Classic OLED 46mm</div>
+        <div class="prod-price">$369</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img src="./image 41.png" alt="" class="rasm">
+        </div>
+        <div class="prod-name">Infinix 7 Flash (Unlocked) Titanium Black</div>
+        <div class="prod-price">$1789</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img src="./Iphone 14 pro 1 (7).png" alt="" class="rasm">
+        </div>
+        <div class="prod-name">Galaxy Buds FE Graphite (SM-R400NZAASEK)</div>
+        <div class="prod-price">$99.99</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img src="./image 64.png" alt="" class="rasm">
+        </div>
+        <div class="prod-name">Apple iPad 10.9" Wi-Fi 64GB (MK2L3RU)</div>
+        <div class="prod-price">$388</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+    </div>
+
+    <div class="section-title">Popular Products</div>
+    <div style="
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 2px;
+          background: #222;
+          margin: 0 0 24px;
+        ">
+      <div style="background: #fff; padding: 18px; cursor: pointer" onclick="showPage('detail')">
+        <div style="font-size: 48px; margin-bottom: 8px">
+          <img class="rasm" src="./Group 1.png" alt="">
+        </div>
+        <div style="font-size: 13px; font-weight: 700">Popular Products</div>
+        <p style="font-size: 11px; color: #888; margin: 4px 0 10px">
+          Proin ultricies
+        </p>
+        <button class="btn-primary" style="font-size: 11px; padding: 6px 14px">
+          Shop Now
+        </button>
+      </div>
+      <div style="
+            background: #1a1a1a;
+            padding: 18px;
+            cursor: pointer;
+            color: #fff;
+          " onclick="showPage('detail')">
+        <div style="font-size: 48px; margin-bottom: 8px">
+          <img src="./image 64.png" alt="" class="rasm">
+        </div>
+        <div style="font-size: 13px; font-weight: 700">Ipad Pro</div>
+        <p style="font-size: 11px; color: #888; margin: 4px 0 10px">
+          Consectetur adipiscing elit
+        </p>
+        <button class="btn-primary" style="font-size: 11px; padding: 6px 14px">
+          Shop Now
+        </button>
+      </div>
+      <div style="background: #333; padding: 18px; cursor: pointer; color: #fff" onclick="showPage('detail')">
+        <div style="font-size: 48px; margin-bottom: 8px">
+          <img src="./image 41.png" alt="" class="rasm">
+        </div>
+        <div style="font-size: 13px; font-weight: 700">Samsung Galaxy</div>
+        <p style="font-size: 11px; color: #888; margin: 4px 0 10px">
+          Vestibulum molestie
+        </p>
+        <button class="btn-primary" style="font-size: 11px; padding: 6px 14px">
+          Shop Now
+        </button>
+      </div>
+      <div style="
+            background: #1a1a1a;
+            padding: 18px;
+            cursor: pointer;
+            color: #fff;
+          " onclick="showPage('detail')">
+        <div style="font-size: 48px; margin-bottom: 8px">
+          <img src="./Macbook 1 (1).png" alt="" class="rasm">
+        </div>
+        <div style="font-size: 13px; font-weight: 700">Macbook Pro</div>
+        <p style="font-size: 11px; color: #888; margin: 4px 0 10px">
+          Praesent consequat
+        </p>
+        <button class="btn-primary" style="font-size: 11px; padding: 6px 14px">
+          Shop Now
+        </button>
+      </div>
+    </div>
+
+    <div class="section-title">Discounts up to –50%</div>
+    <div class="products-row">
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="badge">-50%</span>
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img src="./Iphone 14 pro 1 (6).png" alt="" class="rasm">
+        </div>
+        <div class="prod-name">Apple iPhone Pro 512GB Gold (MQ0T3RX)</div>
+        <div class="prod-price">$1230</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="badge">-30%</span>
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img src="./Iphone 14 pro 1 (3).png" alt="" class="rasm">
+        </div>
+        <div class="prod-name">AirPods Max Silver Starlight Aluminum</div>
+        <div class="prod-price">$549</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="badge">-20%</span>
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img src="./Iphone 14 pro 1 (2).png" alt="" class="rasm">
+        </div>
+        <div class="prod-name">
+          Apple Watch Series 8 GPS 45mm Starlight Alum.
+        </div>
+        <div class="prod-price">$399</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+      <div class="prod-card" onclick="showPage('detail')">
+        <span class="badge">-15%</span>
+        <span class="wish"><i class="ti ti-heart"></i></span>
+        <div class="prod-img">
+          <img src="./Iphone 14 pro 1 (8).png" alt="" class="rasm">
+        </div>
+        <div class="prod-name">Apple iPhone 14 Pro 1TB Gold (MQ0T3RX)</div>
+        <div class="prod-price">$1499</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+    </div>
+
+    <div class="banner-sale">
+      <div>
+        <p style="
+              font-size: 11px;
+              color: #f0c040;
+              text-transform: uppercase;
+              letter-spacing: 2px;
+              margin-bottom: 8px;
+            ">
+          Summer 2024
+        </p>
+        <h2>Big Summer<br />Sale</h2>
+        <p>Don't miss incredible deals on all premium electronics</p>
+        <button class="btn-primary" onclick="showPage('products')" style="margin-top: 16px">
+          Shop Now
+        </button>
+      </div>
+      <div class="bg-icon">🛒</div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">cyber</div>
+          <p>
+            We are a modern interior design firm founded in Portland. Our
+            boutique studio offers more than furniture.
+          </p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li>Bonus program</li>
+            <li>Gift cards</li>
+            <li>Credit and payment</li>
+            <li>Service contracts</li>
+            <li>Non-cash payments</li>
+            <li>Payment</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Assistance to the buyer</h4>
+          <ul>
+            <li>Find an order</li>
+            <li>Terms of delivery</li>
+            <li>Exchange and return</li>
+            <li>Guarantee</li>
+            <li>Frequently asked questions</li>
+            <li>Terms of use</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li>About us</li>
+            <li>Contacts</li>
+            <li>Blog</li>
+            <li>Tracking</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Cyber. All rights reserved.</p>
+        <div class="social-row">
+          <i class="ti ti-brand-facebook"></i>
+          <i class="ti ti-brand-instagram"></i>
+          <i class="ti ti-brand-twitter"></i>
+          <i class="ti ti-brand-youtube"></i>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===== PRODUCTS PAGE ===== -->
+  <div id="page-products" class="page">
+    <div style="
+          padding: 12px 24px;
+          background: #fff;
+          border-bottom: 1px solid var(--border);
+          font-size: 12px;
+          color: #888;
+        ">
+      Home › Catalog › <strong style="color: #111">Smartphones</strong>
+    </div>
+    <div class="products-layout">
+      <div class="sidebar">
+        <h4>Brand</h4>
+        <label><input type="checkbox" checked /> Apple</label>
+        <label><input type="checkbox" /> Samsung</label>
+        <label><input type="checkbox" /> Xiaomi</label>
+        <label><input type="checkbox" /> OPPO</label>
+        <label><input type="checkbox" /> Poco</label>
+        <label><input type="checkbox" /> Realme</label>
+        <label><input type="checkbox" /> Nokia</label>
+        <label><input type="checkbox" /> Motorola</label>
+        <label><input type="checkbox" /> Others</label>
+        <h4>Battery capacity</h4>
+        <input type="range" class="filter-range" min="1000" max="6000" value="4000" />
+        <div style="
+              display: flex;
+              justify-content: space-between;
+              font-size: 11px;
+              color: #888;
+              margin-top: 4px;
+            ">
+          <span>1000 mAh</span><span>6000 mAh</span>
+        </div>
+        <h4>Screen Type</h4>
+        <label><input type="checkbox" checked /> OLED</label>
+        <label><input type="checkbox" /> AMOLED</label>
+        <label><input type="checkbox" /> IPS LCD</label>
+        <h4>Screen diagonal</h4>
+        <input type="range" class="filter-range" min="4" max="7" value="6" />
+        <h4>Protection class</h4>
+        <label><input type="checkbox" /> IP68</label>
+        <label><input type="checkbox" /> IP67</label>
+        <label><input type="checkbox" /> IP65</label>
+        <h4>Built-in memory</h4>
+        <label><input type="checkbox" /> 64 GB</label>
+        <label><input type="checkbox" checked /> 128 GB</label>
+        <label><input type="checkbox" /> 256 GB</label>
+        <label><input type="checkbox" /> 512 GB</label>
+        <label><input type="checkbox" /> 1 TB</label>
+      </div>
+      <div class="products-main">
+        <div class="products-header">
+          <div>
+            <h2>Smartphones</h2>
+            <span>Selected Products: 85</span>
+          </div>
+          <select class="sort-select">
+            <option>By rating</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Newest first</option>
+          </select>
+        </div>
+        <div class="prod-grid">
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">
+              Apple iPhone 14 Pro 256GB Gold (MQ0F3RX)
+            </div>
+            <div class="prod-price">$1437</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">
+              Apple iPhone 13 Pro 128GB White (MLVF3RX)
+            </div>
+            <div class="prod-price">$510</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">
+              Apple iPhone 12 3GB/256GB Gold (White 560)
+            </div>
+            <div class="prod-price">$550</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">Apple iPhone 14 Pro 1TB Gold (MQ0T3)</div>
+            <div class="prod-price">$1499</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">Apple iPhone 14 Pro Gold (MQ183RX)</div>
+            <div class="prod-price">$1399</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">
+              Apple iPhone 14 Pro 128GB Deep Purple (MQ0E3)
+            </div>
+            <div class="prod-price">$1600</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">
+              Apple iPhone 13 mini 256GB Pink (MLYD3RX)
+            </div>
+            <div class="prod-price">$850</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">
+              Apple iPhone 14 Pro Gold 1TB (MQ0F3RX)
+            </div>
+            <div class="prod-price">$1399</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+          <div class="prod-card" onclick="showPage('detail')">
+            <span class="wish"><i class="ti ti-heart"></i></span>
+            <div class="prod-img">📱</div>
+            <div class="prod-name">
+              Apple iPhone 15 Pro 256GB Titan (MQXT3RX)
+            </div>
+            <div class="prod-price">$1399</div>
+            <button class="btn-buy">Buy Now</button>
+          </div>
+        </div>
+        <div style="
+              display: flex;
+              gap: 6px;
+              justify-content: center;
+              margin-top: 20px;
+            ">
+          <button style="
+                width: 30px;
+                height: 30px;
+                border: none;
+                border-radius: 4px;
+                background: #111;
+                color: #fff;
+                cursor: pointer;
+                font-size: 13px;
+              ">
+            1
+          </button>
+          <button style="
+                width: 30px;
+                height: 30px;
+                border: 1px solid var(--border);
+                border-radius: 4px;
+                background: #fff;
+                cursor: pointer;
+                font-size: 13px;
+              ">
+            2
+          </button>
+          <button style="
+                width: 30px;
+                height: 30px;
+                border: 1px solid var(--border);
+                border-radius: 4px;
+                background: #fff;
+                cursor: pointer;
+                font-size: 13px;
+              ">
+            3
+          </button>
+          <button style="
+                width: 30px;
+                height: 30px;
+                border: 1px solid var(--border);
+                border-radius: 4px;
+                background: #fff;
+                cursor: pointer;
+                font-size: 13px;
+              ">
+            ...
+          </button>
+          <button style="
+                width: 30px;
+                height: 30px;
+                border: 1px solid var(--border);
+                border-radius: 4px;
+                background: #fff;
+                cursor: pointer;
+                font-size: 13px;
+              ">
+            13
+          </button>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">cyber</div>
+          <p>We are a modern electronics retailer.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li>Bonus program</li>
+            <li>Gift cards</li>
+            <li>Credit</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Assistance</h4>
+          <ul>
+            <li>Find order</li>
+            <li>Delivery</li>
+            <li>Returns</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li>About us</li>
+            <li>Contacts</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Cyber.</p>
+        <div class="social-row">
+          <i class="ti ti-brand-facebook"></i><i class="ti ti-brand-instagram"></i><i class="ti ti-brand-twitter"></i>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===== PRODUCT DETAIL PAGE ===== -->
+  <div id="page-detail" class="page">
+    <div style="
+          padding: 12px 24px;
+          background: #fff;
+          border-bottom: 1px solid var(--border);
+          font-size: 12px;
+          color: #888;
+        ">
+      Home › Catalog › Smartphones ›
+      <strong style="color: #111">Apple iPhone 14 Pro Max</strong>
+    </div>
+    <div class="detail-layout">
+      <div>
+        <div class="main-img">📱</div>
+        <div class="thumb-row">
+          <div class="thumb active">📱</div>
+          <div class="thumb">🟣</div>
+          <div class="thumb">⚫</div>
+          <div class="thumb">🟡</div>
+        </div>
+      </div>
+      <div class="detail-info">
+        <h1>Apple iPhone 14 Pro Max</h1>
+        <div class="price-row">
+          <span class="price-main">$1399</span>
+          <span class="price-old">$1499</span>
+        </div>
+        <div style="font-size: 12px; color: #888; margin-bottom: 10px">
+          Sales color
+        </div>
+        <div class="color-row">
+          <div class="color-dot active" style="background: #6b4f99"></div>
+          <div class="color-dot" style="background: #1c1c1e"></div>
+          <div class="color-dot" style="background: #c0c0c0"></div>
+          <div class="color-dot" style="background: #f0c040"></div>
+          <div class="color-dot" style="background: #8b7355"></div>
+        </div>
+        <div style="font-size: 12px; color: #888; margin-bottom: 10px">
+          Storage
+        </div>
+        <div class="storage-row">
+          <button class="storage-btn">128GB</button>
+          <button class="storage-btn active">256GB</button>
+          <button class="storage-btn">512GB</button>
+          <button class="storage-btn">1TB</button>
+        </div>
+        <div class="detail-btns">
+          <button class="btn-cart">
+            <i class="ti ti-shopping-cart" style="margin-right: 6px"></i> Add
+            to Cart
+          </button>
+          <button class="btn-wish2"><i class="ti ti-heart"></i></button>
+        </div>
+        <div style="
+              display: grid;
+              grid-template-columns: 1fr 1fr 1fr;
+              gap: 10px;
+              margin-bottom: 20px;
+            ">
+          <div style="
+                background: #f5f5f5;
+                border-radius: 6px;
+                padding: 10px;
+                text-align: center;
+                font-size: 11px;
+              ">
+            <div style="font-weight: 700; font-size: 13px">1–2 days</div>
+            <div style="color: #888; margin-top: 2px">Fast delivery</div>
+          </div>
+          <div style="
+                background: #f5f5f5;
+                border-radius: 6px;
+                padding: 10px;
+                text-align: center;
+                font-size: 11px;
+              ">
+            <div style="font-weight: 700; font-size: 13px">In stock</div>
+            <div style="color: #888; margin-top: 2px">Available</div>
+          </div>
+          <div style="
+                background: #f5f5f5;
+                border-radius: 6px;
+                padding: 10px;
+                text-align: center;
+                font-size: 11px;
+              ">
+            <div style="font-weight: 700; font-size: 13px">1 year</div>
+            <div style="color: #888; margin-top: 2px">Guaranteed</div>
+          </div>
+        </div>
+        <p style="font-size: 12px; color: #555; line-height: 1.8">
+          iPhone 14 Pro features a groundbreaking 48MP main camera, Always-On
+          display with Dynamic Island, and A16 Bionic chip. Pro camera system
+          with 3x Telephoto, Ultra Wide, and new Photonic Engine.
+        </p>
+      </div>
+    </div>
+
+    <div style="padding: 0 24px 24px; background: #fff">
+      <div class="spec-section">
+        <h3>Screen</h3>
+        <div class="spec-row">
+          <span>Screen type</span><span>Super Retina XDR</span>
+        </div>
+        <div class="spec-row">
+          <span>Screen resolution</span><span>1290×2796</span>
+        </div>
+        <div class="spec-row">
+          <span>Refresh rate</span><span>120 Hz</span>
+        </div>
+        <div class="spec-row">
+          <span>Pixel density</span><span>460 ppi</span>
+        </div>
+        <div class="spec-row"><span>Panel type</span><span>OLED</span></div>
+        <div class="spec-row">
+          <span>Additional</span><span>Dynamic Island, Always-On, True Tone, Wide color (P3)</span>
+        </div>
+      </div>
+      <div class="spec-section">
+        <h3>CPU</h3>
+        <div class="spec-row">
+          <span>Chipset</span><span>A16 Bionic</span>
+        </div>
+        <div class="spec-row"><span>Number of cores</span><span>6</span></div>
+      </div>
+    </div>
+
+    <div class="reviews-section">
+      <h2>Reviews</h2>
+      <div class="rating-summary">
+        <div>
+          <div class="big-rating">4.8</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="rating-bars">
+          <div class="rbar">
+            <span style="width: 60px; font-size: 11px">Excellent</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" style="width: 90%"></div>
+            </div>
+            <span style="font-size: 11px; width: 20px">5</span>
+          </div>
+          <div class="rbar">
+            <span style="width: 60px; font-size: 11px">Good</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" style="width: 40%"></div>
+            </div>
+            <span style="font-size: 11px; width: 20px">4</span>
+          </div>
+          <div class="rbar">
+            <span style="width: 60px; font-size: 11px">Average</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" style="width: 15%"></div>
+            </div>
+            <span style="font-size: 11px; width: 20px">3</span>
+          </div>
+          <div class="rbar">
+            <span style="width: 60px; font-size: 11px">Below avg</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" style="width: 8%"></div>
+            </div>
+            <span style="font-size: 11px; width: 20px">2</span>
+          </div>
+          <div class="rbar">
+            <span style="width: 60px; font-size: 11px">Poor</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" style="width: 3%"></div>
+            </div>
+            <span style="font-size: 11px; width: 20px">1</span>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="avatar" style="background: #e8d5f0; color: #6b4f99">
+            SC
+          </div>
+          <div>
+            <div class="review-name">Shane Camp</div>
+            <div class="stars" style="font-size: 12px">★★★</div>
+          </div>
+          <span class="review-date">12 days ago</span>
+        </div>
+        <p class="review-text">
+          I couldn't be happier with my purchase! The sales person was very
+          helpful and didn't take long at all to get me set up with my new
+          iPhone.
+        </p>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="avatar" style="background: #d5e8f0; color: #185fa5">
+            RR
+          </div>
+          <div>
+            <div class="review-name">Ronald Richards</div>
+            <div class="stars" style="font-size: 12px">★★★★★</div>
+          </div>
+          <span class="review-date">14 days ago</span>
+        </div>
+        <p class="review-text">
+          It's very easy to navigate and it's my 5th iPhone. The camera is
+          outstanding and the battery life has been impressive.
+        </p>
+      </div>
+      <div class="review-card">
+        <div class="review-header">
+          <div class="avatar" style="background: #f0e8d5; color: #854f0b">
+            DK
+          </div>
+          <div>
+            <div class="review-name">Devon King</div>
+            <div class="stars" style="font-size: 12px">★★★★</div>
+          </div>
+          <span class="review-date">21 days ago</span>
+        </div>
+        <p class="review-text">
+          It has an amazing display and exceptional charging. Absolutely the
+          most beautiful phone I've ever owned.
+        </p>
+      </div>
+      <button style="
+            width: 100%;
+            margin-top: 16px;
+            border: 1px solid var(--border);
+            background: #fff;
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 13px;
+            cursor: pointer;
+          ">
+        View More ↓
+      </button>
+    </div>
+
+    <div style="
+          padding: 24px;
+          background: #fff;
+          border-top: 8px solid var(--light);
+        ">
+      <div class="section-title" style="margin: 0 0 14px">
+        Related Products
+      </div>
+      <div class="products-row" style="padding: 0">
+        <div class="prod-card" onclick="showPage('detail')">
+          <span class="wish"><i class="ti ti-heart"></i></span>
+          <div class="prod-img">📱</div>
+          <div class="prod-name">Apple iPhone 15 Pro 512GB Gold</div>
+          <div class="prod-price">$1437</div>
+          <button class="btn-buy">Buy Now</button>
+        </div>
+        <div class="prod-card" onclick="showPage('detail')">
+          <span class="wish"><i class="ti ti-heart"></i></span>
+          <div class="prod-img">🎧</div>
+          <div class="prod-name">AirPods Max Silver Starlight</div>
+          <div class="prod-price">$549</div>
+          <button class="btn-buy">Buy Now</button>
+        </div>
+        <div class="prod-card" onclick="showPage('detail')">
+          <span class="wish"><i class="ti ti-heart"></i></span>
+          <div class="prod-img">⌚</div>
+          <div class="prod-name">Apple Watch Series 9 GPS 45mm</div>
+          <div class="prod-price">$399</div>
+          <button class="btn-buy">Buy Now</button>
+        </div>
+        <div class="prod-card" onclick="showPage('detail')">
+          <span class="wish"><i class="ti ti-heart"></i></span>
+          <div class="prod-img">📱</div>
+          <div class="prod-name">Apple iPhone 14 Pro 1TB Gold</div>
+          <div class="prod-price">$1499</div>
+          <button class="btn-buy">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">cyber</div>
+          <p>We are a modern electronics retailer.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li>Bonus program</li>
+            <li>Gift cards</li>
+            <li>Credit</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Assistance</h4>
+          <ul>
+            <li>Find order</li>
+            <li>Delivery</li>
+            <li>Returns</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li>About us</li>
+            <li>Contacts</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Cyber.</p>
+        <div class="social-row">
+          <i class="ti ti-brand-facebook"></i><i class="ti ti-brand-instagram"></i><i class="ti ti-brand-twitter"></i>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function showPage(name) {
+      document
+        .querySelectorAll(".page")
+        .forEach((p) => p.classList.remove("active"));
+      document.getElementById("page-" + name).classList.add("active");
+      window.scrollTo(0, 0);
+    }
+
+    document.querySelectorAll(".color-dot").forEach((dot) => {
+      dot.addEventListener("click", function () {
+        document
+          .querySelectorAll(".color-dot")
+          .forEach((d) => d.classList.remove("active"));
+        this.classList.add("active");
+      });
+    });
+
+    document.querySelectorAll(".storage-btn").forEach((btn) => {
+      btn.addEventListener("click", function () {
+        document
+          .querySelectorAll(".storage-btn")
+          .forEach((b) => b.classList.remove("active"));
+        this.classList.add("active");
+      });
+    });
+
+    document.querySelectorAll(".thumb").forEach((t) => {
+      t.addEventListener("click", function () {
+        document
+          .querySelectorAll(".thumb")
+          .forEach((x) => x.classList.remove("active"));
+        this.classList.add("active");
+      });
+    });
+
+    document.querySelectorAll(".cat-chip").forEach((chip) => {
+      chip.addEventListener("click", function () {
+        document
+          .querySelectorAll(".cat-chip")
+          .forEach((c) => c.classList.remove("active"));
+        this.classList.add("active");
+      });
+    });
+  </script>
+</body>
+
+</html>
